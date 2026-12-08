@@ -191,6 +191,16 @@ ELORA follows a frontend-backend architecture:
 **Developed as a full-stack e-commerce project using React, TypeScript and Express.**
 
 
+<img width="350" height="350" alt="Screenshot 2026-12-08 at 6 57 01 PM" src="https://github.com/user-attachments/assets/2612bba9-9cf8-4eea-961e-23bc4f9d482f" />
+<img width="350" height="350" alt="Screenshot 2026-12-08 at 6 59 27 PM" src="https://github.com/user-attachments/assets/32f490f3-6c1e-41ca-8ef7-489916507a75" />
+<img width="350" height="350" alt="Screenshot 2026-12-08 at 6 58 59 PM" src="https://github.com/user-attachments/assets/b8ec25e5-5719-4450-a593-746379fee4ab" />
+<img width="350" height="350" alt="Screenshot 2026-12-08 at 6 58 41 PM" src="https://github.com/user-attachments/assets/fea267cb-e1c8-4aa2-9ac8-d66490843f81" />
+<img width="350" height="350" alt="Screenshot 2026-12-08 at 6 58 12 PM" src="https://github.com/user-attachments/assets/a350b766-c8df-4d2e-b281-78d647c48eb1" />
+<img width="350" height="350" alt="Screenshot 2026-12-08 at 6 57 47 PM" src="https://github.com/user-attachments/assets/c75325cc-4885-4267-9cd7-840236420841" />
+
+
+
+
 
 
 
