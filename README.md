@@ -1,75 +1,175 @@
-# React + TypeScript + Vite
+# ELORA – Skincare & Beauty Store
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**Your Skin, Your Ritual.**
 
-Currently, two official plugins are available:
+ELORA is a modern skincare and beauty e-commerce web application built to provide a smooth and intuitive online shopping experience. Users can explore skincare products, manage their wishlist and cart, create accounts, and place orders through a clean, responsive interface.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+🌐 **Live Website:** https://elora-topaz-chi.vercel.app/
 
-## React Compiler
+🔗 **Backend API:** https://elora-backend-it5o.onrender.com/
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## ✨ Features
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+- **Home Page:** A welcoming landing page introducing the ELORA brand.
+- **Product Browsing:** Explore skincare products fetched dynamically from the backend API.
+- **Product Details:** View individual product information, ingredients and benefits.
+- **Search & Filtering:** Find products and filter them by category.
+- **User Authentication:** Sign up and log in with password hashing and JWT-based authentication.
+- **User Profile:** Access profile information.
+- **Shopping Cart:** Add, remove and update product quantities with automatic total calculations.
+- **Wishlist:** Save and manage favourite products.
+- **Checkout:** Enter and validate delivery information.
+- **Payment:** Choose between UPI QR (demo) and Cash on Delivery.
+- **Order Confirmation:** View order details after checkout.
+- **Order Tracking:** View the order status through a demo tracking timeline.
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## 🛠️ Tech Stack
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+| Technology | Purpose |
+|---|---|
+| React | Frontend UI |
+| TypeScript | Type safety |
+| Tailwind CSS | Styling and responsive design |
+| React Router | Client-side navigation |
+| Context API | Global state management |
+| Node.js | Backend runtime |
+| Express.js | REST API |
+| JSON | Product data source |
+| bcryptjs | Password hashing |
+| JSON Web Token | Authentication |
+| localStorage | Client-side data persistence |
+| Vercel | Frontend deployment |
+| Render | Backend deployment |
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+## 📁 Project Structure
 
+```text
+ELORA/
+│
+├── public/
+│   └── images/
+│
+├── server/
+│   └── src/
+│       ├── data/
+│       │   └── products.json
+│       ├── routes/
+│       │   └── auth.ts
+│       └── index.ts
+│
+├── src/
+│   ├── assets/
+│   ├── components/
+│   ├── context/
+│   ├── pages/
+│   ├── services/
+│   ├── types/
+│   ├── App.tsx
+│   ├── main.tsx
+│   └── index.css
+│
+├── index.html
+├── package.json
+├── vite.config.ts
+└── README.md
 ```
 
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
+## ⚙️ Getting Started
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+Follow these steps to run ELORA locally.
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+### Prerequisites
 
+- Node.js
+- npm
+- Git
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/gauripandey23/ELORA.git
+cd ELORA
 ```
+
+### 2. Install frontend dependencies
+
+```bash
+npm install
+```
+
+### 3. Configure frontend environment variables
+
+Create a `.env` file in the root directory:
+
+```env
+VITE_API_URL=http://localhost:5001
+```
+
+### 4. Start the frontend
+
+```bash
+npm run dev
+```
+
+### 5. Set up the backend
+
+Open another terminal:
+
+```bash
+cd server
+npm install
+```
+
+Create a `.env` file inside the `server` directory:
+
+```env
+JWT_SECRET=your_secret_key
+PORT=5001
+```
+
+### 6. Start the backend
+
+```bash
+npm run dev
+```
+
+The frontend and backend will now run locally in separate development servers.
+
+## 🔌 API Endpoints
+
+| Method | Endpoint | Description |
+|---|---|---|
+| GET | `/` | Check backend status |
+| GET | `/api/products` | Fetch all products |
+| POST | `/api/auth/signup` | Register a new user |
+| POST | `/api/auth/login` | Authenticate an existing user |
+
+## 🏗️ Application Architecture
+
+ELORA follows a frontend-backend architecture:
+
+1. The React frontend handles the user interface and interactions.
+2. The frontend communicates with the Express backend through HTTP requests.
+3. Express provides REST API endpoints for product retrieval and authentication.
+4. Product information is served from a JSON data source.
+5. Context API manages shared application state, including authentication, cart and wishlist.
+6. localStorage is used to persist selected client-side data across page reloads.
+
+## 🚀 Deployment
+
+- **Frontend:** Deployed on Vercel.
+- **Backend:** Deployed on Render.
+- **Product Data:** Served through the Express API from a JSON file.
+
+## 📌 Future Improvements
+
+- Database integration for persistent product and user management.
+- Admin dashboard for managing products.
+- Integration with a real payment gateway.
+- Real-time order tracking.
+
+---
+
+**Developed as a full-stack e-commerce project using React, TypeScript and Express.**
