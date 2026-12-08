@@ -173,3 +173,9 @@ ELORA follows a frontend-backend architecture:
 ---
 
 **Developed as a full-stack e-commerce project using React, TypeScript and Express.**
+
+
+
+
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/b0d3dac5-8065-4e94-ac18-9077dc2515e1" />
+
