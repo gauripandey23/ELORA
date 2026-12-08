@@ -27,6 +27,9 @@ ELORA is a modern skincare and beauty e-commerce web application built to provid
 - **Order Confirmation:** View order details after checkout.
 - **Order Tracking:** View the order status through a demo tracking timeline.
 
+
+**Note:** UPI payment is implemented as a demo flow and does not process real transactions. Order tracking displays a simulated order-status timeline.
+
 ## 🛠️ Tech Stack
 
 | Technology | Purpose |
@@ -54,12 +57,14 @@ ELORA/
 │   └── images/
 │
 ├── server/
-│   └── src/
-│       ├── data/
-│       │   └── products.json
-│       ├── routes/
-│       │   └── auth.ts
-│       └── index.ts
+│   ├── src/
+│   │   ├── data/
+│   │   │   └── products.json
+│   │   ├── routes/
+│   │   │   └── auth.ts
+│   │   └── index.ts
+│   ├── package.json
+│   └── tsconfig.json
 │
 ├── src/
 │   ├── assets/
@@ -158,6 +163,10 @@ ELORA follows a frontend-backend architecture:
 4. Product information is served from a JSON data source.
 5. Context API manages shared application state, including authentication, cart and wishlist.
 6. localStorage is used to persist selected client-side data across page reloads.
+
+7. - Product data is maintained in a JSON file and served through the Express API.
+   - Cart, wishlist, authentication data and orders use browser localStorage for client-side persistence.
+   - No external database is used in the current implementation.
 
 ### System Architecture
 
