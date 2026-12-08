@@ -1,0 +1,57 @@
+[
+  {
+    "id": 5,
+    "name": "Overnight Repair Cream",
+    "category": "Moisturiser",
+    "price": 699,
+    "description": "A rich night cream for your evening skincare routine.",
+    "ingredients": ["Ceramides", "Aloe Vera"],
+    "benefits": ["Nourishment", "Skin hydration"],
+    "image": "/images/cream.png",
+    "inStock": true
+  },
+  {
+    "id": 1,
+    "name": "Gentle Cleansing Foam",
+    "category": "Cleanser",
+    "price": 499,
+    "description": "A gentle daily cleanser that removes dirt and impurities without stripping the skin.",
+    "ingredients": ["Aloe Vera", "Glycerin", "Green Tea"],
+    "benefits": ["Gentle cleansing", "Hydration", "Fresh skin"],
+    "image": "/images/cleanser.png",
+    "inStock": true
+  },
+  {
+    "id": 2,
+    "name": "Hydrating Face Wash",
+    "category": "Cleanser",
+    "price": 399,
+    "description": "A refreshing face wash designed for everyday cleansing.",
+    "ingredients": ["Cucumber", "Glycerin"],
+    "benefits": ["Refreshes skin", "Removes impurities"],
+    "image": "/images/facewash.png",
+    "inStock": true
+  },
+  {
+    "id": 3,
+    "name": "Radiance Vitamin C Serum",
+    "category": "serum",
+    "price": 799,
+    "description": "A lightweight serum that helps brighten the appearance of dull skin.",
+    "ingredients": ["Vitamin C", "Hyaluronic Acid"],
+    "benefits": ["Brighter-looking skin", "Hydration"],
+    "image": "/images/serum.png",
+    "inStock": true
+  },
+  {
+    "id": 4,
+    "name": "Daily Hydrating Moisturiser",
+    "category": "Moisturiser",
+    "price": 599,
+    "description": "A nourishing moisturiser that keeps your skin soft and hydrated.",
+    "ingredients": ["Shea Butter", "Hyaluronic Acid"],
+    "benefits": ["Long-lasting hydration", "Soft skin"],
+    "image": "/images/moisturiser.png",
+    "inStock": true
+  }
+]
