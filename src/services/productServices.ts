@@ -1,8 +1,7 @@
 import type { Product } from "../types/product";
 
 export async function getProducts(): Promise<Product[]> {
-  const response = await fetch("http://localhost:5001/api/products");
-
+  const response = await fetch(`${import.meta.env.VITE_API_URL}/api/products`);
   if (!response.ok) {
     throw new Error("Failed to fetch products");
   }
