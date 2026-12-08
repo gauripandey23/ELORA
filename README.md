@@ -8,6 +8,8 @@ ELORA is a modern skincare and beauty e-commerce web application built to provid
 
 🔗 **Backend API:** https://elora-backend-it5o.onrender.com/
 
+💻 **GitHub Repository:** https://github.com/gauripandey23/ELORA
+
 ---
 
 ## ✨ Features
@@ -157,6 +159,11 @@ ELORA follows a frontend-backend architecture:
 5. Context API manages shared application state, including authentication, cart and wishlist.
 6. localStorage is used to persist selected client-side data across page reloads.
 
+### System Architecture
+
+![ELORA Application Flowchart](https://github.com/user-attachments/assets/b0d3dac5-8065-4e94-ac18-9077dc2515e1)
+
+
 ## 🚀 Deployment
 
 - **Frontend:** Deployed on Vercel.
@@ -177,5 +184,5 @@ ELORA follows a frontend-backend architecture:
 
 
 
-<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/b0d3dac5-8065-4e94-ac18-9077dc2515e1" />
+
 
